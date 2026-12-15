@@ -1,0 +1,33 @@
+{
+  "evaluation_tiers": [
+    "development_tests",
+    "public_benchmark_suite",
+    "calibration_suite",
+    "locked_release_suite",
+    "independent_challenge_suite"
+  ],
+  "held_out_seeds": {
+    "dcl_bench": 2026,
+    "ddd_bench": 2026,
+    "dpa_bench": 2026,
+    "dpi_bench": 2026,
+    "dpr_bench": 2026
+  },
+  "locked_files_sha256": {
+    "benchmarks/PUBLIC_SUITE.md": "8e92097ae33dc2cae02a84d9779970941b9b2624ebcb13fa84e7fde791a4e2e2",
+    "benchmarks/dbu_bench/annotations/gold_30.json": "f651fadbcbc7819f49954adeffbe7541a7ddf4be064172b8a302ae2350d640e4",
+    "benchmarks/dcl_bench/scenarios.py": "50651f06c4e5c770bece4413dc8a811d6829c7d90283451d687ebffcfaa36c5c",
+    "benchmarks/ddd_bench/adversarial.py": "d59171386f52d5d3ad730aa07b9936dfa3cf6245c462746641f6d06ac7189005",
+    "benchmarks/ddd_bench/corruption.py": "97bc6b82f5c41a6f88f62200ee091c9686a27f942a5aef3eb03727263c99311b",
+    "benchmarks/ddd_bench/datasets.py": "73d7e5f260f0d4dcca101a7eb4b17917c75a2bead6b7f0403280e9b259c5cbed",
+    "benchmarks/ddd_bench/human_oracle.py": "92cca34ae6f5a97c72a462d3c7f476e70a7a1603219e819474adb3c2c5a6451a",
+    "benchmarks/ddd_bench/world_generator.py": "ecf258c5d6b05c5c24b408ab8f8159ee8e8fd147441396b8d24a4612713e13fd",
+    "benchmarks/dpa_bench/oracles.py": "baad88fd97c89327b70dfbd20556e56c5cad596c9d9bff76f2652e76a5b15753",
+    "benchmarks/dpi_bench/oracles.py": "8e75a823ec553845b7c8594c82181434d05ce0b41695fef4c8e0f8c785b6f7e6",
+    "benchmarks/dpr_bench/policies.py": "9c4ac84eebcc5ec7b7944829b49146e90260f662e0b19525838007d3fd4a94d2",
+    "benchmarks/hillstrom/generate.py": "f1ce9d4ff83a3b8849af6bde360bcf342b606ba4a686307b823838014db17c1f",
+    "benchmarks/mortgage/generate.py": "5fd5f1495ed0bd4b533e7e631fce7f338b60cdfb330fc2fd3bce0da03e21e467",
+    "benchmarks/retention/generate.py": "3c43fc162f519d769881bdc1bc847bd9d1f231e0128b7790ccec6632cb829134"
+  },
+  "schema_version": "benchmark_protocol_manifest_v1"
+}

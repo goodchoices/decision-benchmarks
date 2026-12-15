@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use decision-benchmarks in research or engineering evaluations, please cite this repository."
+title: "decision-benchmarks: Public Decision Intelligence Benchmarks and 10-DB Challenge"
+type: software
+version: "1.0.0"
+license: "Apache-2.0"
+authors:
+  - family-names: "De Marzi"
+    given-names: "Max"
+    affiliation: "GoodChoices.ai"
+repository-code: "https://github.com/goodchoices/decision-benchmarks"
+url: "https://goodchoices.ai"
+abstract: "Public benchmark methodology specifications, evidence scorecards, and 10-Database Decision Discovery Challenge."

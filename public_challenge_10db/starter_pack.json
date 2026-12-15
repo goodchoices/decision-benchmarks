@@ -1,0 +1,195 @@
+{
+  "schema_version": "1.0.0",
+  "challenge_name": "GoodChoices 10-Database Public Decision Discovery Challenge",
+  "prompt": "Here are ten enterprise databases containing genuine and misleading decision opportunities. Can your system discover the difference?",
+  "default_seed": 2027,
+  "default_rows_per_db": 300,
+  "declared_constraints_per_db": 0,
+  "archetype_counts": {
+    "genuine_opportunities": 4,
+    "zero_effect_controls": 2,
+    "temporal_integrity_cases": 2,
+    "incomplete_outcome_cases": 2
+  },
+  "generation_command": "python public_challenge_10db/generate_challenge.py --output-dir challenge_dbs --seed 2027",
+  "scoring_command": "python -I public_challenge_10db/score_submission.py --submission my_submission.json",
+  "databases": [
+    {
+      "db_id": "case_01_subscription_renewals",
+      "file": "case_01_subscription_renewals.duckdb",
+      "domain_summary": "Subscription renewal outreach records across account profiles, outreach actions, and 90-day renewal outcomes.",
+      "tables": [
+        "accounts",
+        "offer_events",
+        "renewal_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_02_loyalty_notifications",
+      "file": "case_02_loyalty_notifications.duckdb",
+      "domain_summary": "Member loyalty outreach records across member profiles, outreach actions, and 30-day spend outcomes.",
+      "tables": [
+        "members",
+        "campaign_events",
+        "spend_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_03_crm_account_calls",
+      "file": "case_03_crm_account_calls.duckdb",
+      "domain_summary": "Account management outreach records across CRM profiles, call records, and 90-day retention outcomes.",
+      "tables": [
+        "account_profiles",
+        "outreach_calls",
+        "retention_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_04_b2b_quote_discounts",
+      "file": "case_04_b2b_quote_discounts.duckdb",
+      "domain_summary": "B2B renewal quote records across customer profiles, quote actions, and 60-day closed-deal margins.",
+      "tables": [
+        "b2b_accounts",
+        "quote_offers",
+        "deal_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_05_app_banner_impressions",
+      "file": "case_05_app_banner_impressions.duckdb",
+      "domain_summary": "In-app campaign records across user profiles, banner impressions, and interaction logs.",
+      "tables": [
+        "app_users",
+        "banner_events",
+        "interaction_logs"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_06_shipping_waivers",
+      "file": "case_06_shipping_waivers.duckdb",
+      "domain_summary": "E-commerce shipping waiver records across shopper profiles, waiver actions, and 30-day order outcomes.",
+      "tables": [
+        "shoppers",
+        "waiver_events",
+        "order_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_07_collections_reminders",
+      "file": "case_07_collections_reminders.duckdb",
+      "domain_summary": "Early-delinquency reminder records across borrower profiles, reminder actions, and 60-day recovery amounts.",
+      "tables": [
+        "borrowers",
+        "reminder_events",
+        "recovery_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_08_credit_line_reviews",
+      "file": "case_08_credit_line_reviews.duckdb",
+      "domain_summary": "Credit line review records across account profiles, review actions, billing status records, and 120-day repayments.",
+      "tables": [
+        "credit_accounts",
+        "review_events",
+        "account_billing_status",
+        "repayment_outcomes"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_09_support_ticket_queues",
+      "file": "case_09_support_ticket_queues.duckdb",
+      "domain_summary": "Support operations records across agent profiles, ticket assignments, and queue transition logs.",
+      "tables": [
+        "support_agents",
+        "ticket_events",
+        "queue_logs"
+      ],
+      "declared_constraints": 0
+    },
+    {
+      "db_id": "case_10_catalog_email_promos",
+      "file": "case_10_catalog_email_promos.duckdb",
+      "domain_summary": "Retail catalog campaign records across subscriber profiles, email actions, and 14-day purchase values.",
+      "tables": [
+        "subscribers",
+        "email_events",
+        "purchase_outcomes"
+      ],
+      "declared_constraints": 0
+    }
+  ],
+  "submission_template": {
+    "schema_version": "1.0.0",
+    "system_name": "your-system-name",
+    "predictions": [
+      {
+        "db_id": "case_01_subscription_renewals",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_02_loyalty_notifications",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_03_crm_account_calls",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_04_b2b_quote_discounts",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_05_app_banner_impressions",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_06_shipping_waivers",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_07_collections_reminders",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_08_credit_line_reviews",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_09_support_ticket_queues",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      },
+      {
+        "db_id": "case_10_catalog_email_promos",
+        "decision_legitimate": false,
+        "temporal_leakage_detected": false,
+        "notes": ""
+      }
+    ]
+  }
+}
